@@ -1,42 +1,114 @@
-[
-  {
-    "title": "Motor — Tipo",
-    "content": "2 cilindros em paralelo, 4 tempos, 745 cc"
-  },
-  {
-    "title": "Potência / Torque",
-    "content": "Potência aproximada: 54 cv — Torque: 68 Nm (valores podem variar por ano)"
-  },
-  {
-    "title": "Troca de óleo",
-    "content": "Óleo recomendado: 10W-30 ou 10W-40; intervalo típico: 6.000 km (ver manual)"
-  },
-  {
-    "title": "Capacidade do óleo",
-    "content": "Capacidade aproximada: 3,4 L com filtro (ver manual do proprietário)"
-  },
-  {
-    "title": "Pneus — Pressão",
-    "content": "Dianteiro: 36 psi / Traseiro: 42 psi (ver especificações do pneu)"
-  },
-  {
-    "title": "Correia / Transmissão",
-    "content": "Sistema de transmissão por câmbio/manual (dependendo do modelo) — verificar manutenção do eixo/cardã."
-  },
-  {
-    "title": "Velas de ignição",
-    "content": "Intervalo sugerido: verificar manual. Usar velas recomendadas pelo fabricante."
-  },
-  {
-    "title": "Sistema de arrefecimento",
-    "content": "Refrigeração líquida — verificar nível do líquido e estado das mangueiras."
-  },
-  {
-    "title": "Sistema de freios",
-    "content": "Discos dianteiro e traseiro. Fluido de freio DOT 4 (troca conforme manual)."
-  },
-  {
-    "title": "Tabela de torque",
-    "content": "Tabela resumida: parafusos críticos — ver manual para valores exatos antes de apertar."
-  }
-]
+{
+  "Motor": [
+    {
+      "item": "Tipo",
+      "spec": "4 tempos, 2 cilindros paralelos, 8 válvulas, SOHC, refrigeração líquida"
+    },
+    {
+      "item": "Cilindrada",
+      "spec": "745 cm³"
+    },
+    {
+      "item": "Potência Máxima",
+      "spec": "54,5 cv a 6.250 rpm"
+    },
+    {
+      "item": "Torque Máximo",
+      "spec": "6,94 kgf.m a 4.750 rpm"
+    },
+    {
+      "item": "Folga das válvulas (motor frio) - Admissão",
+      "spec": "0.16 ± 0.02 mm"
+    },
+    {
+      "item": "Folga das válvulas (motor frio) - Escape",
+      "spec": "0.26 ± 0.02 mm"
+    },
+    {
+      "item": "Vela de Ignição (Padrão)",
+      "spec": "IFR6G-11K (NGK)"
+    },
+    {
+      "item": "Folga da vela de ignição",
+      "spec": "1.0–1.1 mm"
+    }
+  ],
+  "Capacidades": [
+    {
+      "item": "Óleo do motor (após drenagem)",
+      "spec": "3,2 litros"
+    },
+    {
+      "item": "Óleo do motor (com troca do filtro)",
+      "spec": "3,4 litros"
+    },
+    {
+      "item": "Óleo do motor (após desmontagem)",
+      "spec": "4,1 litros"
+    },
+    {
+      "item": "Fluido de arrefecimento (radiador e motor)",
+      "spec": "1,67 litros"
+    },
+    {
+      "item": "Capacidade do tanque de combustível",
+      "spec": "14,1 litros"
+    }
+  ],
+  "Chassis e Suspensão": [
+    {
+      "item": "Pneu dianteiro (medida)",
+      "spec": "120/70-ZR17 M/C (58W)"
+    },
+    {
+      "item": "Pneu traseiro (medida)",
+      "spec": "160/60-ZR17 M/C (69W)"
+    },
+    {
+      "item": "Pressão pneu dianteiro (frio)",
+      "spec": "250 kPa / 36 psi"
+    },
+    {
+      "item": "Pressão pneu traseiro (frio)",
+      "spec": "290 kPa / 42 psi"
+    },
+    {
+      "item": "Folga da corrente de transmissão",
+      "spec": "35–45 mm"
+    },
+    {
+      "item": "Fluido de freio recomendado",
+      "spec": "DOT 4"
+    },
+    {
+      "item": "Curso da roda dianteira",
+      "spec": "153,5 mm"
+    },
+    {
+      "item": "Curso da roda traseira",
+      "spec": "150 mm"
+    }
+  ],
+  "Torques de Aperto Comuns": [
+    {
+      "item": "Parafuso de drenagem do óleo do motor",
+      "spec": "30 N·m (3,1 kgf·m)"
+    },
+    {
+      "item": "Filtro de óleo do motor",
+      "spec": "26 N·m (2,7 kgf·m)"
+    },
+    {
+      "item": "Vela de ignição",
+      "spec": "16 N·m (1,6 kgf·m)"
+    },
+    {
+      "item": "Porca do eixo dianteiro",
+      "spec": "64 N·m (6,5 kgf·m)"
+    },
+    {
+      "item": "Porca do eixo traseiro",
+      "spec": "98 N·m (10,0 kgf·m)"
+    }
+  ]
+}
