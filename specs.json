@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Motor — Tipo",
+    "content": "2 cilindros em paralelo, 4 tempos, 745 cc"
+  },
+  {
+    "title": "Potência / Torque",
+    "content": "Potência aproximada: 54 cv — Torque: 68 Nm (valores podem variar por ano)"
+  },
+  {
+    "title": "Troca de óleo",
+    "content": "Óleo recomendado: 10W-30 ou 10W-40; intervalo típico: 6.000 km (ver manual)"
+  },
+  {
+    "title": "Capacidade do óleo",
+    "content": "Capacidade aproximada: 3,4 L com filtro (ver manual do proprietário)"
+  },
+  {
+    "title": "Pneus — Pressão",
+    "content": "Dianteiro: 36 psi / Traseiro: 42 psi (ver especificações do pneu)"
+  },
+  {
+    "title": "Correia / Transmissão",
+    "content": "Sistema de transmissão por câmbio/manual (dependendo do modelo) — verificar manutenção do eixo/cardã."
+  },
+  {
+    "title": "Velas de ignição",
+    "content": "Intervalo sugerido: verificar manual. Usar velas recomendadas pelo fabricante."
+  },
+  {
+    "title": "Sistema de arrefecimento",
+    "content": "Refrigeração líquida — verificar nível do líquido e estado das mangueiras."
+  },
+  {
+    "title": "Sistema de freios",
+    "content": "Discos dianteiro e traseiro. Fluido de freio DOT 4 (troca conforme manual)."
+  },
+  {
+    "title": "Tabela de torque",
+    "content": "Tabela resumida: parafusos críticos — ver manual para valores exatos antes de apertar."
+  }
+]

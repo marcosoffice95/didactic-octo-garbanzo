@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projeto NC750X — Assistente de Manutenção</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>NC750X — Assistente de Manutenção</h1>
+    <input id="search" placeholder="Buscar especificação ou termo..." />
+  </header>
+
+  <main class="container">
+    <section class="left">
+      <h2>Especificações</h2>
+      <div id="spec-list" class="card"></div>
+    </section>
+
+    <section class="right">
+      <h2>Histórico de Manutenção</h2>
+      <form id="form-maint">
+        <label>Data: <input type="date" id="m-date" required></label>
+        <label>KM: <input type="number" id="m-km" required></label>
+        <label>Descrição: <input type="text" id="m-desc" required></label>
+        <label>Custo (R$): <input type="number" step="0.01" id="m-cost"></label>
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <div class="controls">
+        <button id="export-json">Exportar JSON</button>
+        <input type="file" id="import-file" accept=".json" />
+        <button id="clear-history">Limpar histórico</button>
+      </div>
+
+      <div id="history-list" class="card"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Projeto NC750X — Gerado automaticamente.</small>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

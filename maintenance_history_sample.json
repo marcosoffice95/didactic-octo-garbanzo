@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2025-01-15",
+    "km": 12000,
+    "desc": "Troca de óleo e filtro",
+    "cost": 180.0
+  },
+  {
+    "date": "2025-04-10",
+    "km": 15000,
+    "desc": "Revisão geral, ajuste de válvulas",
+    "cost": 650.0
+  }
+]
